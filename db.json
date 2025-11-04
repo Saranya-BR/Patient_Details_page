@@ -1,0 +1,45 @@
+{
+  "doctors": [
+    { "id": 1, "name": "Dr. Priya Nair", "specialization": "Cardiologist", "contact": "9876543210", "email": "priya@gmail.com", "password": "1234" },
+    { "id": 2, "name": "Dr. Arun Kumar", "specialization": "Dermatologist", "contact": "9988776655", "email": "arun@gmail.com", "password": "abcd" },
+    { "id": 3, "name": "Dr. Meena Reddy", "specialization": "Pediatrician", "contact": "9090909090", "email": "meena@gmail.com", "password": "meena123" },
+    { "id": 4, "name": "Dr. Karthik Raj", "specialization": "Neurologist", "contact": "9123456789", "email": "karthik@gmail.com", "password": "karthik123" },
+    { "id": 5, "name": "Dr. Anjali Menon", "specialization": "Orthopedic", "contact": "9000090000", "email": "anjali@gmail.com", "password": "anjali123" }
+  ],
+
+  "patients": [
+    { "id": 101, "name": "Rahul Sharma", "age": 32, "gender": "Male", "disease": "Fever", "doctorId": 1 },
+    { "id": 102, "name": "Sneha Iyer", "age": 28, "gender": "Female", "disease": "Allergy", "doctorId": 2 },
+    { "id": 103, "name": "Vikas Singh", "age": 45, "gender": "Male", "disease": "Diabetes", "doctorId": 1 },
+    { "id": 104, "name": "Priyanka Das", "age": 22, "gender": "Female", "disease": "Asthma", "doctorId": 3 },
+    { "id": 105, "name": "Arun Patel", "age": 38, "gender": "Male", "disease": "Migraine", "doctorId": 4 },
+    { "id": 106, "name": "Deepika Rao", "age": 30, "gender": "Female", "disease": "Fracture", "doctorId": 5 },
+    { "id": 107, "name": "Sanjay Kumar", "age": 50, "gender": "Male", "disease": "Heart Disease", "doctorId": 1 },
+    { "id": 108, "name": "Anusha Reddy", "age": 26, "gender": "Female", "disease": "Skin Rash", "doctorId": 2 },
+    { "id": 109, "name": "Ravi Teja", "age": 35, "gender": "Male", "disease": "Joint Pain", "doctorId": 5 },
+    { "id": 110, "name": "Keerthi Raj", "age": 29, "gender": "Female", "disease": "Migraine", "doctorId": 4 },
+    { "id": 111, "name": "Manoj Sharma", "age": 41, "gender": "Male", "disease": "Diabetes", "doctorId": 1 },
+    { "id": 112, "name": "Lakshmi Devi", "age": 33, "gender": "Female", "disease": "Allergy", "doctorId": 2 },
+    { "id": 113, "name": "Naveen Kumar", "age": 48, "gender": "Male", "disease": "Parkinson’s", "doctorId": 4 },
+    { "id": 114, "name": "Ritu Jain", "age": 25, "gender": "Female", "disease": "Fever", "doctorId": 3 },
+    { "id": 115, "name": "Harish Varma", "age": 37, "gender": "Male", "disease": "Bone Injury", "doctorId": 5 }
+  ],
+
+  "appointments": [
+    { "id": 501, "patientId": 101, "doctorId": 1, "date": "2025-11-05", "status": "Scheduled" },
+    { "id": 502, "patientId": 102, "doctorId": 2, "date": "2025-11-06", "status": "Completed" },
+    { "id": 503, "patientId": 103, "doctorId": 1, "date": "2025-11-07", "status": "Cancelled" },
+    { "id": 504, "patientId": 104, "doctorId": 3, "date": "2025-11-08", "status": "Scheduled" },
+    { "id": 505, "patientId": 105, "doctorId": 4, "date": "2025-11-09", "status": "Completed" },
+    { "id": 506, "patientId": 106, "doctorId": 5, "date": "2025-11-10", "status": "Scheduled" },
+    { "id": 507, "patientId": 107, "doctorId": 1, "date": "2025-11-11", "status": "Scheduled" },
+    { "id": 508, "patientId": 108, "doctorId": 2, "date": "2025-11-12", "status": "Completed" },
+    { "id": 509, "patientId": 109, "doctorId": 5, "date": "2025-11-13", "status": "Scheduled" },
+    { "id": 510, "patientId": 110, "doctorId": 4, "date": "2025-11-14", "status": "Cancelled" },
+    { "id": 511, "patientId": 111, "doctorId": 1, "date": "2025-11-15", "status": "Scheduled" },
+    { "id": 512, "patientId": 112, "doctorId": 2, "date": "2025-11-16", "status": "Scheduled" },
+    { "id": 513, "patientId": 113, "doctorId": 4, "date": "2025-11-17", "status": "Completed" },
+    { "id": 514, "patientId": 114, "doctorId": 3, "date": "2025-11-18", "status": "Scheduled" },
+    { "id": 515, "patientId": 115, "doctorId": 5, "date": "2025-11-19", "status": "Scheduled" }
+  ]
+}
